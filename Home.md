@@ -1,1 +1,1 @@
-Welcome to the Nex wiki!
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Our project, Nex, is a top-down, randomly generated, tile based, dungeon crawler that supports up to two players in networked multiplayer. Players in Nex will explore the dungeon as their chosen class to combat monsters, protect their friend, and find loot. However, the deeper they go, the harder and more expansive the dungeon becomes. Fortunately for the players, they can level up along the way by defeating monsters; hopefully becoming strong enough to face the next level. 
